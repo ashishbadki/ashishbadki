@@ -35,9 +35,10 @@ I’m an Electronics &amp; Telecommunication Engineering student exploring appli
 | Project | Problem &amp; evidence | Stack | Links |
 | --- | --- | --- | --- |
 | **MathForge** | **Focus:** reusable math and scientific-computing routines. **Evidence:** a pure-Python library with a published v1.0.0 release. | Python | [Project](https://github.com/ashishbadki/ashishbadki.github.io/tree/main/all_aiml_projects/1_MathForge) · [Docs source](https://github.com/ashishbadki/ashishbadki.github.io/tree/main/all_aiml_projects/1_MathForge/docs) · [v1.0.0](https://github.com/ashishbadki/ashishbadki.github.io/releases/tag/mathforge-v1.0.0) |
+| **DataPulse** · *Planned* | **Focus:** a production-oriented data and machine-learning platform. **Evidence:** listed as planned in the project catalogue; no implementation is linked yet. | Not yet specified | [Project catalogue](https://github.com/ashishbadki/ashishbadki.github.io) |
+| **RemoteCollab** | **Focus:** collaborative workspaces and communication. **Evidence:** the source includes workspace management, invite flows, channels, and WebSocket chat. | TypeScript · React · Express · MongoDB/Mongoose · WebSockets | [Repository](https://github.com/ashishbadki/remote-collab) |
 | **House Price Predictor** | **Problem:** estimate Mumbai house prices. **Evidence:** the project documents leakage-aware preprocessing and group-aware splitting and evaluation. | Python · pandas · NumPy · scikit-learn · Streamlit | [Repository](https://github.com/ashishbadki/House-Price-Predictor-) |
 | **Student Performance Predictor** | **Problem:** predict student Pass/Fail outcomes from study hours and attendance. **Evidence:** the app pairs a FastAPI backend with a React + TypeScript frontend. | Python · FastAPI · scikit-learn · React · TypeScript | [Repository](https://github.com/ashishbadki/Student_performance_predictor) |
-| **ACS-BE-PROJECT** · *In progress* | **Focus:** a hardware-knowledge foundation for a planned AI robotics framework. **Evidence:** deterministic component, relationship, and capability validation; the feasibility engine remains future work. | Python · C/C++ · YAML · JSON Schema | [Repository](https://github.com/ashishbadki/ACS-BE-PROJECT) |
 
 *The House Price Predictor README uses a placeholder demo URL, so no live demo is linked.*
 
