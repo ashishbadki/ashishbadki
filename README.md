@@ -4,9 +4,9 @@
 
 <div align="center">
 
-### Aspiring AI/ML Engineer · Electronics &amp; Telecommunication Engineering student
+### AI/ML-focused Developer · Python · Applied Machine Learning
 
-Building practical machine-learning applications and Python tools, with an emphasis on clear evaluation and dependable implementation.
+I learn by building Python tools and machine-learning applications, with a focus on sound evaluation, testable code, and clear documentation.
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?lines=Applied+Machine+Learning;Scientific+Computing;Reliable+AI+Engineering" alt="Applied Machine Learning · Scientific Computing · Reliable AI Engineering" />
@@ -28,23 +28,24 @@ Building practical machine-learning applications and Python tools, with an empha
 
 ## About
 
-I’m an Electronics &amp; Telecommunication Engineering student exploring applied machine learning, scientific computing, and software engineering. I learn by building: from data-driven applications to Python libraries, with attention to making the work understandable and testable.
+I’m Ashish, an AI/ML-focused developer exploring applied machine learning, scientific computing, and software engineering. I build projects to understand the foundations behind the tools and to make the results practical, testable, and understandable.
 
 ## Featured projects
 
 | Project | Problem &amp; evidence | Stack | Links |
 | --- | --- | --- | --- |
 | **MathForge** | **Focus:** reusable math and scientific-computing routines. **Evidence:** a pure-Python library with a published v1.0.0 release. | Python | [Project](https://github.com/ashishbadki/ashishbadki.github.io/tree/main/all_aiml_projects/1_MathForge) · [Docs source](https://github.com/ashishbadki/ashishbadki.github.io/tree/main/all_aiml_projects/1_MathForge/docs) · [v1.0.0](https://github.com/ashishbadki/ashishbadki.github.io/releases/tag/mathforge-v1.0.0) |
-| **DataPulse** · *Planned* | **Focus:** a production-oriented data and machine-learning platform. **Evidence:** listed as planned in the project catalogue; no implementation is linked yet. | Not yet specified | [Project catalogue](https://github.com/ashishbadki/ashishbadki.github.io) |
-| **RemoteCollab** | **Focus:** collaborative workspaces and communication. **Evidence:** the source includes workspace management, invite flows, channels, and WebSocket chat. | TypeScript · React · Express · MongoDB/Mongoose · WebSockets | [Repository](https://github.com/ashishbadki/remote-collab) |
-| **House Price Predictor** | **Problem:** estimate Mumbai house prices. **Evidence:** the project documents leakage-aware preprocessing and group-aware splitting and evaluation. | Python · pandas · NumPy · scikit-learn · Streamlit | [Repository](https://github.com/ashishbadki/House-Price-Predictor-) |
+| **Drift-Aware Adaptive ML** · *Research in progress* | Exploring concept drift, online learning, delayed feedback, and evaluation under changing data. The repository is at its initial research and foundation stage. | Python · Machine Learning | [Repository](https://github.com/ashishbadki/Drift-Aware-Adaptive-ML) |
 | **Student Performance Predictor** | **Problem:** predict student Pass/Fail outcomes from study hours and attendance. **Evidence:** the app pairs a FastAPI backend with a React + TypeScript frontend. | Python · FastAPI · scikit-learn · React · TypeScript | [Repository](https://github.com/ashishbadki/Student_performance_predictor) |
+| **House Price Predictor** | **Problem:** estimate Mumbai house prices. **Evidence:** the project documents leakage-aware preprocessing and group-aware splitting and evaluation. | Python · pandas · NumPy · scikit-learn · Streamlit | [Repository](https://github.com/ashishbadki/House-Price-Predictor-) |
+| **Learning-AIML** | A hands-on learning repository with implementations and exercises in mathematics, machine learning, neural networks, and transformers. | Python · NumPy · PyTorch · scikit-learn | [Repository](https://github.com/ashishbadki/Learning-AIML-) |
+| **RemoteCollab** | **Focus:** collaborative workspaces and communication. **Evidence:** the source includes workspace management, invite flows, channels, and WebSocket chat. | TypeScript · React · Express · MongoDB/Mongoose · WebSockets | [Repository](https://github.com/ashishbadki/remote-collab) |
 
 *The House Price Predictor README uses a placeholder demo URL, so no live demo is linked.*
 
 ## Current focus
 
-I’m strengthening my AI/ML foundations through hands-on work: careful data preparation and model evaluation, testable scientific Python, and connecting model applications to APIs and user interfaces.
+I’m strengthening my AI/ML foundations through hands-on implementations, building model-backed applications with APIs and user interfaces, and exploring how models can adapt to changing data. I care about careful evaluation and engineering work that is clear and testable.
 
 ## GitHub stats
 
@@ -58,5 +59,5 @@ I’m strengthening my AI/ML foundations through hands-on work: careful data pre
 <hr />
 
 <p align="center">
-  Built with GitHub Markdown · Contact: <a href="https://github.com/ashishbadki">@ashishbadki on GitHub</a>
+  <a href="https://ashishbadki.github.io/">Portfolio</a> · <a href="https://github.com/ashishbadki">GitHub</a>
 </p>
